@@ -17,7 +17,7 @@ HC-SR04 5V Ultrasonic Distance Sensor
 **Example:**
 
     {
-        "device_id": 12345678,
+        "deviceId": 12345678,
         "measurements": [
             {
                 "distance": 123
