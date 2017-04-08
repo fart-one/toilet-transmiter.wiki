@@ -42,6 +42,6 @@ HC-SR04 5V Ultrasonic Distance Sensor
 * version - firmware version (int)
 
 ### MQTT parameters
-* *QOS* - 1
-* *retain* - set/true
+* **QOS** - 1
+* **retain** - set/true
 
