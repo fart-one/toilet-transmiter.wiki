@@ -15,7 +15,6 @@
         "status": 0,
         "version": 0
     }
-
 * device_id - equal to ESP8266 chip id (32-bit integer)
 * measurements - array full of very important measurements
 ** distance - measured distance between sensor and ... something - that how we know if toilet is occupied (int0
