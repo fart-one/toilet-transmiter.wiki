@@ -36,9 +36,9 @@ HC-SR04 5V Ultrasonic Distance Sensor
     * methane - level of methane in the toiled (int) [_not measured jet_]
     * (...) - time will tell what else wi will measure ... noice level maybe ? :P
 * status - this field define if toilet is occupied (int)
-    * 0 - not occupied
-    * 10 - occupied
-    * 520 -  unknown
+    * 0  - unknown
+    * 10 - not occupied
+    * 20 - occupied
 * version - firmware version (int)
 
 ### MQTT parameters
