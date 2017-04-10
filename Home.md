@@ -12,7 +12,7 @@ HC-SR04 5V Ultrasonic Distance Sensor
 | D2 | Echo |
 
 ## config
-Config need to be uploaded to ESP8266 filesystem as `config.json`. You can use https://github.com/esp8266/arduino-esp8266fs-plugin for that.
+Config need to be uploaded to ESP8266 filesystem as `config.json`. You can use https://github.com/esp8266/arduino-esp8266fs-plugin for that. Just place `config.json` in `data` directory of your sketch.
 
 ### Sample config.json
     {
