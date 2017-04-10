@@ -11,6 +11,17 @@ HC-SR04 5V Ultrasonic Distance Sensor
 | D1 | Trig |
 | D2 | Echo |
 
+## config
+Config need to be uploaded to ESP8266 filesystem as `config.json`. You can use https://github.com/esp8266/arduino-esp8266fs-plugin for that
+### Sample config.json
+    {
+	"SSID" : "wifi_SSID",
+	"wifiPassword" : "wifi_password",
+	"mqttServer" : "mqtt_server",
+	"mqttUser" : "mqtt_user",
+	"mqttPassword" : "mqtt_password",
+	"officeId"	: "office_id"
+    }
 ## message
 
 ### JSON Template
