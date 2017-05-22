@@ -12,24 +12,34 @@ Topic address format:
 ```json
 {
   "version": "1",
-  "dev_id": "123",
-  "data": {
+  "device_id": "123",
+  "payload": {
     "status": 10,
     "measurements": [
       {
         "type": "distance",
         "value": 123
+      },
+      {
+        "type": "methane",
+        "value": 123
+      },
+      {
+        "type": "movement",
+        "status": true
       }
     ]
   }
 }
 ```
 * `version` - current communication version
-* `dev_id` - device unique id, used for identification
-* `data` - block with payload
+* `device_id` - device unique id, used for identification
+* `payload` - block with payload
   * `status` - integer enum value describes current restroom status
-    * `0` - free
-    * `10` - occupied
+    * `0` - unknown
+    * `10` - free
+    * `20` - occupied
   * `measuremets` - raw measuremets values
     * `type` - describe measure type
     * `value` - current measure value
+    * `status` -
