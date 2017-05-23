@@ -15,7 +15,7 @@ Topic address format:
   - `lwat` - **last will and testament**, should contain status frame with `unknown` status if possible
   - `meta` -  information about beacon: type, alias/name, location information, placement and another configured parameters
 
-## Status communication frame format
+## Status communication frame format (example for toilet-beacon)
 ```json
 {
   "version": "1",
